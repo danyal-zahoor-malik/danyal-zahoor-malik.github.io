@@ -180,3 +180,14 @@ form.cform{display:grid;gap:14px}
 @media(max-width:900px){.rel-grid,.rel-grid.rel-3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.rel-grid,.rel-grid.rel-3{grid-template-columns:1fr}}
 section.related{padding-bottom:10px}
+
+/* Google Business Profile map */
+.map-wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:stretch}
+.map-frame{border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);min-height:360px;background:#e9eeec}
+.map-frame iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+.map-info h3{margin-bottom:16px}
+.nap{list-style:none;margin:0 0 22px;padding:0}
+.nap li{padding:10px 0;border-bottom:1px solid var(--border);color:var(--muted);font-size:16px}
+.nap li:last-child{border-bottom:0}
+.nap span{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--heading)}
+@media(max-width:860px){.map-wrap{grid-template-columns:1fr}}
