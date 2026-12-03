@@ -197,7 +197,7 @@ section.related{padding-bottom:10px}
 .dd-btn{background:none;border:0;font:inherit;color:#374151;font-weight:600;font-size:15px;cursor:pointer;padding:6px 0;display:flex;align-items:center;gap:4px}
 .dd-btn:hover{color:var(--primary)}
 .dd-menu{display:none;position:absolute;top:100%;left:-12px;min-width:250px;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);padding:8px;list-style:none;z-index:60}
-.dd:hover .dd-menu,.dd:focus-within .dd-menu,.dd.open .dd-menu{display:block}
+@media(min-width:761px){.dd:hover .dd-menu,.dd:has(:focus-visible) .dd-menu{display:block}}
 .dd-menu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;font-weight:600;color:var(--heading)}
 .dd-menu a:hover{background:var(--soft);color:var(--primary)}
 @media(max-width:760px){.dd{width:100%}.dd-btn{width:100%;justify-content:space-between}.dd-menu{position:static;min-width:0;box-shadow:none;border:0;border-left:2px solid var(--accent);border-radius:0;padding:4px 0 4px 12px;margin-top:6px}.dd:hover .dd-menu,.dd:focus-within .dd-menu{display:none}.dd.open .dd-menu{display:block}}
